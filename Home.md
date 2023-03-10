@@ -2,4 +2,4 @@ The Building and Environment Estimation Program (BEEP) is a plug-in for ArcGIS d
 
 This wiki provides a comprehensive summary of the methodology used to develop BEEP. In addition, it includes detailed information on how to use BEEP and its methodology. By reading this wiki, users will gain a deeper understanding of the principles and best practices that underlie BEEP's approach and will be better equipped to use the tool effectively in their work.
 
-> Use the links on the right to navigate the wiki pages.
+> To navigate the wiki pages, utilize the links located on the right-hand side.
