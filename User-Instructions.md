@@ -17,7 +17,7 @@ Of the three tools, the first two in the list are setup items that only need to 
 
 **Click Fetch Census Tracts**:
 
-![Fetch Census Tracts](https://user-images.githubusercontent.com/49237705/231201384-82554844-6d41-463d-9910-1bdc0a3290cb.png)
+![Fetch Census Tracts](https://user-images.githubusercontent.com/49237705/231204214-f1fcb466-dc84-4d7f-93b4-4f7660405701.png)
 
 This tool will download the 2010 national census tract layer. The download may take some time depending on your internet connection speed.  
 
@@ -35,7 +35,7 @@ This tool will run some one-time-only project setup tasks.
 
 **Click Process Plume Scenario**: 
 
-![Process Plume Scenario](https://user-images.githubusercontent.com/49237705/231203528-b4035837-33a7-43cc-801e-2d2f96078b24.png)
+![Process Plume Scenario](https://user-images.githubusercontent.com/49237705/231204427-6c30287e-3533-4c75-a13c-ca2540437e0c.png)
 
 This tool processes a plume (or area of interest) and can be run as many times as needed for as many plumes that you want to incorporate into your project. Each Plume Scenario requires a unique name. You can name these using any meaningful convention; otherwise, Scenario1, Scenario2, etc. is sufficient.
 
